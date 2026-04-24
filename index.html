@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عبدالرزاق الأحمد | مهندس برمجيات</title>
+    <link rel="stylesheet" href="/src/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen font-cairo transition-colors duration-500 overflow-x-hidden selection:bg-blue-500/30">
+    
+    <!-- Background Decor -->
+    <div id="bg-decor" class="absolute top-0 left-0 w-full h-full pointer-events-none opacity-20 transition-opacity duration-1000 z-0">
+        <div class="absolute top-[-10%] right-[-10%] w-[50%] h-[50%] bg-blue-500 blur-[150px] rounded-full"></div>
+        <div class="absolute bottom-[-10%] left-[-10%] w-[50%] h-[50%] bg-purple-500 blur-[150px] rounded-full"></div>
+    </div>
+
+    <!-- Theme Toggle Button -->
+    <button id="theme-toggle" class="fixed top-8 right-8 z-50 p-4 rounded-2xl border backdrop-blur-xl transition-all shadow-lg bg-slate-900/80 border-slate-800 text-yellow-400 hover:scale-110 active:scale-95">
+        <div id="theme-icon-sun" class="block">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        </div>
+        <div id="theme-icon-moon" class="hidden">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </div>
+    </button>
+
+    <main class="relative z-10 flex items-center justify-center min-h-screen p-6 md:p-12 lg:p-24">
+        <div class="grid grid-cols-1 md:grid-cols-4 md:grid-rows-3 gap-6 max-w-7xl w-full h-auto md:h-[900px]">
+            
+            <!-- HERO -->
+            <div data-animate="slide-up" class="bento-card md:col-span-2 md:row-span-2 justify-center bg-gradient-to-br from-slate-900/80 to-slate-800/40">
+                <div class="status-badge">
+                    <span class="relative flex h-2 w-2">
+                        <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-blue-400 opacity-75"></span>
+                        <span class="relative inline-flex rounded-full h-2 w-2 bg-blue-500"></span>
+                    </span>
+                    متاح للمشاريع الجديدة
+                </div>
+                <h1 class="hero-title">
+                    عبدالرزاق <br /> الأحمد
+                </h1>
+                <p class="hero-subtitle">
+                    مهندس برمجيات وتقنية معلومات، أجمع بين التصميم الأنيق والبنية التحتية التقنية القوية.
+                </p>
+            </div>
+
+            <!-- SERVICES -->
+            <div data-animate="slide-right" class="bento-card md:col-span-2 md:row-span-1">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                    </div>
+                    <div class="icon-arrow">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+                    </div>
+                </div>
+                <h3 class="text-xl font-bold mb-3">الخدمات الأساسية</h3>
+                <ul id="services-list" class="space-y-2 text-sm text-slate-400">
+                    <li class="service-item"><span class="dot"></span> Full-stack Dev</li>
+                    <li class="service-item"><span class="dot"></span> UI/UX Design</li>
+                    <li class="service-item"><span class="dot"></span> IT Infrastructure</li>
+                </ul>
+            </div>
+
+            <!-- SKILLS -->
+            <div data-animate="slide-up" class="bento-card md:col-span-1 md:row-span-2">
+                <div class="flex justify-between items-start mb-8">
+                    <div class="text-blue-500">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m13 2-2 10h9L7 22l2-10H3l10-10z"/></svg>
+                    </div>
+                    <span class="badge-expertise">EXPERTISE</span>
+                </div>
+                <h3 class="text-xl font-bold mb-6">التقنيات</h3>
+                <div id="tech-tags" class="flex flex-wrap gap-2">
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">Node.js</span>
+                    <span class="tech-tag">Express</span>
+                    <span class="tech-tag">Tailwind</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Firebase</span>
+                    <span class="tech-tag">PostgreSQL</span>
+                    <span class="tech-tag">Docker</span>
+                </div>
+                <div class="footer-divider">
+                    <p class="text-xs text-slate-400 leading-tight">أتطور باستمرار مع أحدث الأدوات لتقديم تطبيقات عالية الأداء.</p>
+                </div>
+            </div>
+
+            <!-- PORTFOLIO -->
+            <div data-animate="slide-up" class="bento-card md:col-span-2 md:row-span-1 relative overflow-hidden">
+                <div class="decor-blob"></div>
+                <div class="flex justify-between items-center mb-4">
+                    <h3 class="text-2xl font-bold">Featured Projects</h3>
+                    <span class="text-xs font-mono text-blue-500/50">BUILDING...</span>
+                </div>
+                <div class="portfolio-placeholder">
+                    <p class="text-slate-400 italic text-sm">يتم حالياً تجهيز قائمة المشاريع المبتكرة.</p>
+                </div>
+            </div>
+
+            <!-- CONTACT -->
+            <div data-animate="zoom-in" class="bento-card md:col-span-1 md:row-span-2 justify-between">
+                <div class="flex flex-col gap-3">
+                    <a href="https://www.instagram.com/a5w_5" target="_blank" class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.51"/></svg>
+                        Instagram
+                    </a>
+                    <a href="https://www.facebook.com/share/1Kay1ianCe/" target="_blank" class="contact-link">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        Facebook
+                    </a>
+                    <button id="copy-email" class="contact-link text-right">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2" ry="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                        <span id="email-text">bdwa94239@gmail.com</span>
+                    </button>
+                </div>
+                <a href="https://wa.me/963936257805" target="_blank" class="whatsapp-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg>
+                    WhatsApp
+                </a>
+            </div>
+
+        </div>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+</html>
